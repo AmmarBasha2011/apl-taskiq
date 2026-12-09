@@ -1,20 +1,20 @@
 {
-  "name": "taskiq",
-  "package": "taskiq",
-  "version": "1.0.0",
-  "title": "مكتبة taskiq — مكتبة taskiq للغة APL للغة APL",
-  "description": "مكتبة taskiq للغة APL. كلمات عربية للغة APL تلف حزمة taskiq.",
-  "entry": "taskiq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "taskiq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "taskiq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-taskiq"
+ "name": "taskiq",
+ "package": "taskiq",
+ "version": "1.0.0",
+ "title": "مكتبة taskiq للغة APL",
+ "description": "مكتبة taskiq للغة APL. كلمات عربية للغة APL تلف حزمة taskiq.",
+ "entry": "taskiq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "taskiq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "taskiq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-taskiq"
 }
