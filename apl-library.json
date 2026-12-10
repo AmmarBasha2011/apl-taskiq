@@ -3,7 +3,7 @@
  "package": "taskiq",
  "version": "1.0.0",
  "title": "مكتبة taskiq للغة APL",
- "description": "مكتبة taskiq للغة APL. كلمات عربية للغة APL تلف حزمة taskiq.",
+ "description": "طابور مهام موزّع بدعم كامل لغير المتزامن بأسماء عربية: الوسطاء والنتائج.",
  "entry": "taskiq_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
